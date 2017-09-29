@@ -11,8 +11,12 @@ Lepton has more debug logging when the debug mode is enabled. Put `.leptonrc` in
 }
 ```
 
-- Where is the home directory on Windows? 
-    - `C:\Users\<CurrentUserName>`
+#### Where is my home directory on Windows? 
+[The home directory varies on different Windows platforms](https://stackoverflow.com/a/42966089/3697757), but most of the time you can begin with the following path.
+
+```
+C:\Users\<CurrentUserName>
+```
 
 ### Logs
 - Mac: `~/Library/Application Support/Lepton/logs`
