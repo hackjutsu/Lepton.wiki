@@ -25,7 +25,7 @@ Open the DevTools to inspect the logs. All GUI specific errors/warnings will sho
 - Windows: `Ctrl + Shift + I`
 
 #### Log File
-Non-GUI specific errors/warnings will be logged here.
+Non-GUI specific errors/warnings will be logged here. The default logger level is `info`, and you can change it to `debug` by enabling the debug mode.
 - Mac: `~/Library/Application Support/Lepton/logs`
 - Windows: `C:\Users\<username>\AppData\Roaming\Lepton\logs`
 - Linux: `~/.cached/Lepton/logs`
