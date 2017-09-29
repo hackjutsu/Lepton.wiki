@@ -18,7 +18,13 @@ Lepton has more debug logging when the debug mode is enabled. Put `.leptonrc` in
 C:\Users\<CurrentUserName>
 ```
 
-### Logs
+### Where to find the logs?
+#### Console Log
+Open the DevTools to inspect the logs. All GUI specific errors/warnings will show up here.
+- Mac/Linux: `Command + Option + I`
+- Windows: `Ctrl + Shift + I`
+
+#### Log File
 - Mac: `~/Library/Application Support/Lepton/logs`
 - Windows: `C:\Users\<username>\AppData\Roaming\Lepton\logs`
 - Linux: `~/.cached/Lepton/logs`
