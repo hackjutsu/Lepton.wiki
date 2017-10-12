@@ -1,5 +1,3 @@
-# Proxy
-
 Copy and paste the following snippet to `~/.leptonrc`. Create the file if it does not exist, and don't forget to change the address to your own.
 ```JSON
 {
