@@ -1,4 +1,3 @@
-## FAQ
 ### My snippet's language is classified as "Other"
 Lepton depends on GitHub API to detect the language. If it fails, the snippet's language is marked as "Other". However, we can put `// vim: syntax=<your_language>` at the top to explicitly specify the language.
 ```
@@ -8,7 +7,7 @@ let test = 'This is a javascript file'
 
 ### Search
 Limited by GitHub API, Lepton supports searching for following fields.
-- file name
+- filename
 - description
 - tag
 - gist id
