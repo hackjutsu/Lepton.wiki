@@ -18,7 +18,7 @@ Limited by GitHub API, Lepton supports searching for following fields.
 ```
 
 ### Proxy
-Place your proxy configurations in `~/.leptonrc`. 
+Place your proxy configurations in `~/.leptonrc`. Update the "address" field to your own proxy.
 ```
     "proxy": {
         "enable": true,
