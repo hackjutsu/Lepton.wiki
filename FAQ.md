@@ -21,7 +21,7 @@ Limited by GitHub API, Lepton supports searching for following fields.
 Place your proxy configurations in `~/.leptonrc`. 
 ```
     "proxy": {
-        "enable": false,
+        "enable": true,
         "address": "socks://localhost:1080"
     }
 ```
