@@ -6,13 +6,14 @@ let test = 'This is a javascript file'
 ```
 
 ### Search
-Limited by GitHub API, Lepton supports searching for following fields.
+Shortcut: `Shift + Space`. Limited by GitHub API, Lepton supports searching for following fields.
 - filename
 - description
 - tag
 - gist id
 
 ### Title and Tags
+Use the following pattern to specify the titles and tags for your snippets.
 ```
 [title] description #tag1 #tag2
 ```
