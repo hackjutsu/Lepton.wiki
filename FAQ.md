@@ -28,5 +28,9 @@ Place your proxy configurations in `~/.leptonrc`. Update the "address" field to 
 ```
 Check out the [.leptonrc template](https://gist.github.com/1ad7e4968eb64d881ec9dedd6c0f400b) to explore more configuration options.
 
+### Enable GitHub Enterprise
+Create a GitHub token with `gist` enabled. Put the token long with other configs in the `enterprise` section in `.leptonrc` config file.
+https://gist.github.com/hackjutsu/1ad7e4968eb64d881ec9dedd6c0f400b#file-leptonrc-L22-L27
+
 ### Donation
 *We DON'T accept donation personally.* If you like, feel free to donate to [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Ways_to_Give), which helps sustain free knowledge through Wikipedia and its sister projects for people around the world. You are welcome to create an issue to share how much you have contributed.
