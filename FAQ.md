@@ -18,6 +18,8 @@ Use the following pattern to specify the titles and tags for your snippets.
 [title] description #tag1 #tag2
 ```
 
+### What's .leptonrc and where to place it?
+
 ### Proxy
 Place your proxy configurations in `~/.leptonrc`. Update the "address" field to your own proxy.
 ```
@@ -29,9 +31,8 @@ Place your proxy configurations in `~/.leptonrc`. Update the "address" field to 
 Check out the [.leptonrc template](https://gist.github.com/1ad7e4968eb64d881ec9dedd6c0f400b) to explore more configuration options.
 
 ### Enable GitHub Enterprise
-Create a GitHub token with `gist` enabled. 
+Create a GitHub token with `gist` enabled. Put the token along with other configs in the `enterprise` section in `.leptonrc` config file.
 
-Put the token along with other configs in the `enterprise` section in `.leptonrc` config file.
 https://gist.github.com/hackjutsu/1ad7e4968eb64d881ec9dedd6c0f400b#file-leptonrc-L22-L27
 
 ### Donation
