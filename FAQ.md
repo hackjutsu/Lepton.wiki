@@ -21,6 +21,13 @@ Use the following pattern to specify the titles and tags for your snippets.
 ### What's ".leptonrc" and where to place it?
 `.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton which is parsed at the Lepton startup.
 
+Internally, Lepton finds `.leptonrc` by calling
+```
+const app = require('electron').app
+const configFilePath = app.getPath('home') + '/.leptonrc'
+```
+https://github.com/hackjutsu/Lepton/blob/master/main.js#L239-L240
+
 ### Proxy
 Place your proxy configurations in `~/.leptonrc`. Update the "address" field to your own proxy.
 ```
