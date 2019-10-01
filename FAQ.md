@@ -21,7 +21,7 @@ Use the following pattern to specify the titles and tags for your snippets.
 ### What's ".leptonrc" and where to place it?
 `.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton which is parsed at the Lepton startup.
 
-Internally, Lepton finds `.leptonrc` by calling
+Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually by not always point to the home directory.
 ```
 const app = require('electron').app
 const configFilePath = app.getPath('home') + '/.leptonrc'
