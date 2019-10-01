@@ -18,7 +18,8 @@ Use the following pattern to specify the titles and tags for your snippets.
 [title] description #tag1 #tag2
 ```
 
-### What's .leptonrc and where to place it?
+### What's ".leptonrc" and where to place it?
+`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton which is parsed at the Lepton startup.
 
 ### Proxy
 Place your proxy configurations in `~/.leptonrc`. Update the "address" field to your own proxy.
