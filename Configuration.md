@@ -5,6 +5,7 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
 ```json
 {
     "theme": "light",
+    "autoUpdate": false,
     "snippet": {
         "expanded": true,
         "newSnippetPrivate": false,
@@ -49,6 +50,7 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
 | FIELD | SUB-FIELD | OPTIONS (first option is default) | DESCRIPTION |
 | :--- | :--- | :--- | :--- |
 | theme | | light \| dark | select light or dark theme |
+| autoUpdate| | false \| true | auto-download updates (excludes macOS)
 | snippet | expanded | true \| false | expansion for snippets |
 | | newSnippetPrivate |	false \| true | privacy for new snippets |
 | | sorting | updated_at \| created_at \| description | snippets order |
