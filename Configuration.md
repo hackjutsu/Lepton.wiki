@@ -13,7 +13,8 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
         "sortingReverse": true
     },
     "editor" : {
-        "tabSize": 4
+        "tabSize": 4,
+        "validateFilename": true
     },
     "userPanel": {
         "hideProfilePhoto": false
@@ -56,6 +57,7 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
 | | sorting | updated_at \| created_at \| description | snippets order |
 | | sortingReverse | true \| false | reverse the order above |
 | editor | tabSize | number | the tab size in number of spaces |
+| | validateFilename | true \| false | validate whether gist filename is safe |
 | userPanel | hideProfilePhoto | false \| true | hide the profile photo |
 | logger | level | info \| debug | logging level |
 | proxy | enable | false \| true | enable proxy |
