@@ -1,4 +1,4 @@
-Lepton can be configured via a `.leptonrc` configuration file. This file should exist in your home directory.
+Lepton can be configured via a `.leptonrc` configuration file in your home directory.
 
 ## Template `.leptonrc` file
 
