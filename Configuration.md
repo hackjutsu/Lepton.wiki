@@ -26,6 +26,10 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
         "enable": false,
         "address": "socks://localhost:1080"
     },
+    "notifications": {
+        "success": true,
+        "failure": true
+    },
     "shortcuts": {
         "keyShortcutForSearch": "CMD+F",
         "keyNewGist": "CommandOrControl+N",
@@ -62,6 +66,8 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
 | logger | level | info \| debug | logging level |
 | proxy | enable | false \| true | enable proxy |
 | | address | proxy address | your proxy address |
+| notifications | success | true \| false | show notifications for successful actions |
+| | failure | true \| false | show notifications for failed actions |
 | shortcuts | keyShortcutForSearch | <kbd>Shift</kbd>+<kbd>Space</kbd> \| other shortcuts | shortcut for search |
 | | keyNewGist | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>N</kbd> \| other shortcuts | shortcut for new gists |
 | | keyEditGist | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>E</kbd> \| other shortcuts | shortcut for editting gists |
