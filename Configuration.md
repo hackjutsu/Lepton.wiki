@@ -86,10 +86,11 @@ Lepton can be configured via a `.leptonrc` configuration file in your home direc
 Please head to https://github.com/hackjutsu/Lepton/issues for any issues or feature requests. 
 
 ### Home directory on Windows
-The [home directory varies on different Windows distributions](https://stackoverflow.com/questions/9228950/what-is-the-alternative-for-users-home-directory-on-windows-command-prompt/42966089#42966089), but most of the time you can begin with the following path.
+The [home directory varies on different Windows distributions](https://stackoverflow.com/questions/9228950/what-is-the-alternative-for-users-home-directory-on-windows-command-prompt/42966089#42966089), but most of the time you can begin with the following path. Find the exact path by `Command/Ctrl + ,`.
+
 ```
 C:\Users\<CurrentUserName>\.leptonrc
 ```
 
 ### Home directory for Linux snap package
-Lepton uses `app.getPath('home')` to find `.leptonrc`, but it may point to `~/snap/lepton/current` instead of  `~`.
+Lepton uses `app.getPath('home')` to find `.leptonrc`, but it may point to `~/snap/lepton/current` instead of  `~`. Find the exact path by `Command/Ctrl + ,`.
