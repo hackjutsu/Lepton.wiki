@@ -19,7 +19,7 @@ Use the following pattern to specify the titles and tags for your snippets.
 ```
 
 ### What's ".leptonrc" and where to place it?
-`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton which is parsed at the Lepton startup. The file is not auto generated. **Users need to create `.leptonrc` if they want to configure Lepton.**
+`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton parsed at the app startup. The file is not auto generated. **Users need to create `.leptonrc` if they want to configure Lepton.**
 
 Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually but not always points to the home directory.
 ```
