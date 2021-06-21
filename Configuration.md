@@ -1,4 +1,4 @@
-Lepton can be configured via a `.leptonrc` configuration file in your home directory. For Lepton after v1.9.0, the path of the `.leptonrc` can be found at the About page by `Command/Ctrl + ,`.
+Lepton is configured by the `.leptonrc` file in your home directory. For Lepton after v1.9.0, the path of the `.leptonrc` can be found at the About page(`Command/Ctrl + ,`).
 
 ## Template `.leptonrc` file
 
