@@ -26,7 +26,7 @@ Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually 
 const app = require('electron').app
 const configFilePath = app.getPath('home') + '/.leptonrc'
 ```
-https://github.com/hackjutsu/Lepton/blob/master/main.js#L239-L240
+https://github.com/hackjutsu/Lepton/blob/master/main.js#L298
 
 ### Proxy
 Place your proxy configurations in `~/.leptonrc`. Update the "address" field to your own proxy.
@@ -36,12 +36,10 @@ Place your proxy configurations in `~/.leptonrc`. Update the "address" field to 
         "address": "socks://localhost:1080"
     }
 ```
-Check out the [.leptonrc template](https://gist.github.com/1ad7e4968eb64d881ec9dedd6c0f400b) to explore more configuration options.
+Check out the [.leptonrc template](https://github.com/hackjutsu/Lepton/wiki/Configuration) to explore more configuration options.
 
 ### Enable GitHub Enterprise
-Create a GitHub token with `gist` enabled. Put the token along with other configs in the `enterprise` section in `.leptonrc` config file.
-
-https://github.com/hackjutsu/Lepton/blob/master/main.js#L298
+[Create a GitHub token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `gist` enabled. Put the token along with other configs in the `enterprise` section in `.leptonrc` config file.
 
 ### Donation
 *We DON'T accept donation personally.* If you like, feel free to donate to [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Ways_to_Give), which helps sustain free knowledge through Wikipedia and its sister projects for people around the world. You are welcome to create an issue to share how much you have contributed.
