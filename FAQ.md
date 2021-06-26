@@ -19,9 +19,9 @@ Use the following pattern to specify the titles and tags for your snippets.
 ```
 
 ### What's ".leptonrc" and where to place it?
-`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton parsed at the app startup. The file is not auto-generated. **Users need to create `.leptonrc` if they want to configure Lepton.**
+`.leptonrc` is a centralized configuration file for Lepton and is parsed at the app startup. The file is not auto-generated. **Users need to create `.leptonrc` if they want to configure Lepton.** You can find the exact path by checking the About page (`Cmd + ,`).
 
-Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually but not always points to the home directory.
+Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually points to the home directory.
 ```
 const app = require('electron').app
 const configFilePath = app.getPath('home') + '/.leptonrc'
@@ -42,7 +42,7 @@ Check out the [.leptonrc template](https://github.com/hackjutsu/Lepton/wiki/Conf
 [Create a GitHub token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `gist` enabled. Put the token and other configs in the `enterprise` section in the `.leptonrc` config file.
 
 ### Scope for GitHub Access Token
-`gist`
+`gist`.
 
 ### About data collection
 Lepton is a pure desktop client of GitHub Gist without its own service. All data are either saved locally or in the GitHub Gist service.
