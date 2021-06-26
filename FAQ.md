@@ -6,7 +6,7 @@ let test = 'This is a javascript file'
 ```
 
 ### Search
-Shortcut: `Shift + Space`. Limited by GitHub API, Lepton supports searching for following fields.
+Shortcut: `Shift + Space`. Limited by GitHub API, Lepton supports searching for the following fields.
 - filename
 - description
 - tag
@@ -19,7 +19,7 @@ Use the following pattern to specify the titles and tags for your snippets.
 ```
 
 ### What's ".leptonrc" and where to place it?
-`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton parsed at the app startup. The file is not auto generated. **Users need to create `.leptonrc` if they want to configure Lepton.**
+`.leptonrc` is short for "Lepton Runtime Configuration". It's a centralized configuration file for Lepton parsed at the app startup. The file is not auto-generated. **Users need to create `.leptonrc` if they want to configure Lepton.**
 
 Internally, Lepton finds `.leptonrc` by calling `getPath('home')` which usually but not always points to the home directory.
 ```
@@ -39,7 +39,13 @@ Place your proxy configurations in `~/.leptonrc`. Update the "address" field to 
 Check out the [.leptonrc template](https://github.com/hackjutsu/Lepton/wiki/Configuration) to explore more configuration options.
 
 ### Enable GitHub Enterprise
-[Create a GitHub token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `gist` enabled. Put the token along with other configs in the `enterprise` section in `.leptonrc` config file.
+[Create a GitHub token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `gist` enabled. Put the token and other configs in the `enterprise` section in the `.leptonrc` config file.
+
+### Scope for GitHub Access Token
+`gist`
+
+### About data collection
+Lepton is a pure desktop client of GitHub Gist without its own service. All data are either saved locally or in the GitHub Gist service.
 
 ### Donation
-*We DON'T accept donation personally.* If you like, feel free to donate to [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Ways_to_Give), which helps sustain free knowledge through Wikipedia and its sister projects for people around the world. You are welcome to create an issue to share how much you have contributed.
+*We DON'T accept donations personally.* If you like, feel free to donate to [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Ways_to_Give), which helps sustain free knowledge through Wikipedia and its sister projects for people around the world. You are welcome to create an issue to share how much you have contributed.
