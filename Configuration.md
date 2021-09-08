@@ -76,7 +76,7 @@ Lepton is configured by the `.leptonrc` file in your home directory. For Lepton 
 | | keyImmersiveMode | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>I</kbd> \| other shortcuts | shortcut for immersive mode |
 | | keyAboutPage | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>,</kbd> \| other shortcuts | shortcut for about page |
 | | keyDashboard | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>D</kbd> \| other shortcuts | shortcut for dashboard |
-| | keySyncGists | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>R</kbd> \| other shortcuts | shortcut for sycning |
+| | keySyncGists | <kbd>Command</kbd>/<kbd>Control</kbd>+<kbd>R</kbd> \| other shortcuts | shortcut for syncing |
 | enterprise | enable | false \| true | enable GitHub Enterprise |
 | | host | host address	| GitHub Enterprise host address |
 | | token | token	| token with "gist" scope enabled |
